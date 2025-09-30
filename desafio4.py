@@ -1,12 +1,27 @@
-import msvcrt
+# FIXME: MULTIPLATAFORMA
 
-def limpar_buffer():
-    while msvcrt.kbhit():  # Enquanto houver teclas no buffer
-        msvcrt.getch()     # Consome a tecla
+# uso do Python no Windows, Linuxl, macOS
 
-# Exemplo de uso
-print("Digite algo: ")
-texto = input()
-limpar_buffer()  # Limpa o buffer
-print("Buffer limpo, digite novamente: ")
-texto_novo = input()
+# FIXME: Usos
+
+# Console, Web, Data Science,Embarcados
+
+# FIXME: Identação
+x = -5
+if x > 0:
+    print("verdadeiro é maior que 0")
+else:
+    print("falso , nao [e] maior que zero")
+
+
+# FIXME: Tipagem Dinamica
+
+# int  str float complex
+
+# FIXME? bibliotecas
+
+# import
+
+"""
+  comentarios
+"""
